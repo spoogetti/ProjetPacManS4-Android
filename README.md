@@ -6,6 +6,8 @@ A Pac-Man game for Android, written in Java for a mobile development course in t
 |---|---|---|
 | <img src="docs/main-menu.png" alt="Main menu" width="220"> | <img src="docs/in-game.png" alt="In game" width="220"> | <img src="docs/high-scores.png" alt="High scores" width="220"> |
 
+**Blog article:** [An android app to play Pac-Man](https://spoogetti.github.io/spageti-hugo-blog/posts/2021/5-may/an-android-app-to-play-pac-man/): the context of the project and how it was built.
+
 ## Features
 
 - Levels stored as text files and rendered in a GridView through a custom adapter
